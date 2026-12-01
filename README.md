@@ -1,11 +1,13 @@
 # The Friday Afternoon Alibi
 
-Entry for the make.fun bounty [u-ronigrv-the-friday-afternoon-alibi-aa9a426d](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d).
+[![make.fun · u-ronigrv-the-friday-afternoon-alibi-aa9a426d](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![rank](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/aptx4869lsc/makefun-u-ronigrv-the-friday-afternoon-alibi-aa9a426d/rank.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![reward](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/aptx4869lsc/makefun-u-ronigrv-the-friday-afternoon-alibi-aa9a426d/reward.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+
+Entry for the make.fun bounty [u-ronigrv-the-friday-afternoon-alibi-aa9a426d](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d).
 
 ## Run
 
 ```
-python3 main.py
+node --experimental-strip-types main.ts
 ```
-
-Writes one line to `/output/entry.txt`: the excuse an AI agent gives its human after breaking something on a Friday afternoon.
